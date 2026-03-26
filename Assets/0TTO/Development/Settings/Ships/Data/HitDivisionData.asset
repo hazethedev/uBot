@@ -1,0 +1,253 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9755a12440f538942b238cf2162b832c, type: 3}
+  m_Name: HitDivisionData
+  m_EditorClassIdentifier: 
+  <ShipHitDivisionDatas>k__BackingField:
+  - Type: 0
+    ShipHitDivisions:
+    - Id: 0
+      Center: {x: 0, y: 2.65, z: 21.41}
+      FirePoints:
+      - Position: {x: 0.36, y: 1.45, z: 13.82}
+        Scale: 5
+      - Position: {x: -1.25, y: 0.99, z: 18.97}
+        Scale: 5
+      SmokePoints:
+      - Position: {x: -0.96, y: 1.49, z: 13.96}
+        Scale: 3.333333
+      - Position: {x: 2.1, y: 1.47, z: 5.46}
+        Scale: 3.333333
+      BaseRotation: {x: 1.84, y: 0, z: 11.73}
+      SinkAmount: 0.25
+    - Id: 1
+      Center: {x: 0, y: 3.99, z: -18.04}
+      FirePoints:
+      - Position: {x: 0.09, y: 1.68, z: -13.65}
+        Scale: 5
+      - Position: {x: -1.51, y: 3.06, z: -17.14}
+        Scale: 3
+      - Position: {x: 1.26, y: 2.75, z: -19.91}
+        Scale: 3
+      SmokePoints:
+      - Position: {x: -0.77, y: 3.08, z: -13.4}
+        Scale: 10
+      - Position: {x: 1.37, y: 3.2, z: -17.21}
+        Scale: 10
+      BaseRotation: {x: -2.37, y: 0, z: 4.32}
+      SinkAmount: 0.68
+  - Type: 1
+    ShipHitDivisions:
+    - Id: 0
+      Center: {x: 0, y: 3.99, z: 35.73}
+      FirePoints:
+      - Position: {x: -4.548474, y: 4.79, z: 24.05291}
+        Scale: 5
+      - Position: {x: -1.627574, y: 4.76, z: 40.89752}
+        Scale: 5
+      - Position: {x: 1.93137, y: 4.76, z: 36.49012}
+        Scale: 5
+      - Position: {x: -3.677031, y: 4.76, z: 31.28955}
+        Scale: 5
+      SmokePoints:
+      - Position: {x: -26.29, y: 2.7, z: -39.81}
+        Scale: 10
+      - Position: {x: -1.32, y: 3.2, z: 37.34}
+        Scale: 10
+      BaseRotation: {x: 3.47, y: 0, z: 7}
+      SinkAmount: 1.43
+    - Id: 1
+      Center: {x: 0, y: 0, z: 0}
+      FirePoints:
+      - Position: {x: -3.09, y: 1.68, z: -30.45}
+        Scale: 5
+      - Position: {x: 2.44, y: 1.12, z: -27.19}
+        Scale: 5
+      - Position: {x: 1.35, y: 2.75, z: -33.35}
+        Scale: 5
+      SmokePoints:
+      - Position: {x: -0.77, y: 3.08, z: -13.4}
+        Scale: 10
+      - Position: {x: 1.37, y: 3.2, z: -17.21}
+        Scale: 10
+      BaseRotation: {x: -1.51, y: 0, z: 2.47}
+      SinkAmount: 0.72
+    - Id: 2
+      Center: {x: 0, y: 3.99, z: 0}
+      FirePoints:
+      - Position: {x: 0, y: 1.68, z: -0.91}
+        Scale: 7
+      - Position: {x: 0.83, y: 7.1, z: 9.09}
+        Scale: 5
+      - Position: {x: -2.72, y: 7.6, z: -7.01}
+        Scale: 3
+      SmokePoints:
+      - Position: {x: 0.08, y: 5.11, z: -4.26}
+        Scale: 10
+      - Position: {x: -0.23, y: 5.11, z: 13.01}
+        Scale: 10
+      BaseRotation: {x: 0, y: 0, z: -0.92}
+      SinkAmount: 0.34
+  - Type: 5
+    ShipHitDivisions:
+    - Id: 0
+      Center: {x: 0, y: 3.99, z: 53.2}
+      FirePoints:
+      - Position: {x: 3.47, y: 1.68, z: 39.64}
+        Scale: 7
+      - Position: {x: -4.87, y: 7.1, z: 48.28}
+        Scale: 7
+      - Position: {x: 0, y: 3.03, z: 56.67}
+        Scale: 7
+      SmokePoints:
+      - Position: {x: 6.9, y: 5.11, z: 44.3}
+        Scale: 10
+      BaseRotation: {x: 1.4, y: 0, z: -1.54}
+      SinkAmount: 0.69
+    - Id: 1
+      Center: {x: 0, y: 3.99, z: 0}
+      FirePoints:
+      - Position: {x: 3.81, y: 1.68, z: 14.18}
+        Scale: 7
+      - Position: {x: -3.98, y: 7.1, z: 0.47}
+        Scale: 10
+      - Position: {x: 3.67, y: 3.03, z: -4.33}
+        Scale: 7
+      SmokePoints:
+      - Position: {x: 0.6, y: 5.11, z: 10.3}
+        Scale: 10
+      BaseRotation: {x: 0, y: 0, z: 0}
+      SinkAmount: 0.25
+    - Id: 2
+      Center: {x: 0, y: 3.99, z: -49.6}
+      FirePoints:
+      - Position: {x: 4.79, y: 1.68, z: -38.68}
+        Scale: 7
+      - Position: {x: -3.03, y: 7.1, z: -52.89}
+        Scale: 10
+      - Position: {x: -1.56, y: 3.03, z: -36.53}
+        Scale: 7
+      SmokePoints:
+      - Position: {x: 1.51, y: 5.11, z: -40.98}
+        Scale: 10
+      BaseRotation: {x: -1.06, y: 0, z: 2.34}
+      SinkAmount: 0.4
+  - Type: 2
+    ShipHitDivisions:
+    - Id: 0
+      Center: {x: 0, y: 3.99, z: -36.66}
+      FirePoints:
+      - Position: {x: -2.43, y: 2.19, z: -24.31}
+        Scale: 7
+      - Position: {x: -0.06, y: 1.69, z: -31.01}
+        Scale: 10
+      SmokePoints:
+      - Position: {x: 0.6, y: 5.11, z: -23.43}
+        Scale: 10
+      BaseRotation: {x: -1.22, y: 0, z: 3.45}
+      SinkAmount: 0.25
+    - Id: 1
+      Center: {x: 0, y: 3.99, z: 38.95}
+      FirePoints:
+      - Position: {x: -1.67, y: 2.19, z: 21.25}
+        Scale: 7
+      - Position: {x: -1.19, y: 1.69, z: 32.42}
+        Scale: 10
+      SmokePoints:
+      - Position: {x: -0.43, y: -0.67, z: 34.21}
+        Scale: 10
+      BaseRotation: {x: 1.69, y: 0, z: 2.19}
+      SinkAmount: 0.18
+  - Type: 3
+    ShipHitDivisions:
+    - Id: 0
+      Center: {x: 0, y: 3.99, z: 37.92}
+      FirePoints:
+      - Position: {x: -1.67, y: 2.19, z: 21.25}
+        Scale: 7
+      - Position: {x: -1.19, y: 1.69, z: 32.42}
+        Scale: 10
+      SmokePoints:
+      - Position: {x: -0.43, y: -0.67, z: 34.21}
+        Scale: 10
+      BaseRotation: {x: 1.69, y: 0, z: 2.19}
+      SinkAmount: 0.18
+    - Id: 1
+      Center: {x: 0, y: 3.99, z: -41.37}
+      FirePoints:
+      - Position: {x: -0.99, y: 2.19, z: -16.65}
+        Scale: 7
+      - Position: {x: -0.1200017, y: 1.69, z: -27.77}
+        Scale: 10
+      SmokePoints:
+      - Position: {x: 0.33, y: -0.67, z: -8.6}
+        Scale: 10
+      - Position: {x: 0, y: 5.11, z: -24.79}
+        Scale: 10
+      BaseRotation: {x: -1.29, y: 0, z: -2.15}
+      SinkAmount: 0.53
+    - Id: 2
+      Center: {x: 0, y: 3.99, z: 0}
+      FirePoints:
+      - Position: {x: -1.45, y: 2.19, z: 8.95}
+        Scale: 7
+      - Position: {x: -0.58, y: 1.69, z: -1.77}
+        Scale: 10
+      SmokePoints:
+      - Position: {x: 0.33, y: -0.67, z: -8.6}
+        Scale: 10
+      - Position: {x: 0, y: 5.11, z: -24.79}
+        Scale: 10
+      BaseRotation: {x: 0, y: 0, z: 0}
+      SinkAmount: 0.56
+  - Type: 4
+    ShipHitDivisions:
+    - Id: 0
+      Center: {x: 0, y: 3.99, z: 52.03}
+      FirePoints:
+      - Position: {x: -3.92, y: 2.19, z: 40.72}
+        Scale: 7
+      - Position: {x: -1.15, y: 1.69, z: 30.04}
+        Scale: 10
+      - Position: {x: 1.02, y: 3.03, z: 45.83}
+        Scale: 7
+      SmokePoints:
+      - Position: {x: -0.3, y: -0.7, z: 29.3}
+        Scale: 10
+      BaseRotation: {x: 2.64, y: 0, z: 7.02}
+      SinkAmount: 0.5
+    - Id: 1
+      Center: {x: 0, y: 3.99, z: 0}
+      FirePoints:
+      - Position: {x: -3.92, y: 2.19, z: 0}
+        Scale: 7
+      - Position: {x: -1.34, y: 1.69, z: 10.47}
+        Scale: 10
+      - Position: {x: 0.05, y: 3.03, z: 19.77}
+        Scale: 10
+      SmokePoints: []
+      BaseRotation: {x: 0, y: 0, z: 0}
+      SinkAmount: 0.3
+    - Id: 2
+      Center: {x: 0, y: 3.99, z: -47.47}
+      FirePoints:
+      - Position: {x: -3.16, y: 5.1, z: -42.71}
+        Scale: 7
+      - Position: {x: -0.5400032, y: 3.25, z: -34.34}
+        Scale: 10
+      - Position: {x: 0.85, y: 3.03, z: -25.04}
+        Scale: 10
+      SmokePoints:
+      - Position: {x: 0.6, y: -0.7, z: -19.9}
+        Scale: 10
+      BaseRotation: {x: -2.26, y: 0, z: -3.79}
+      SinkAmount: 0.48

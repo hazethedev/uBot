@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6b14fcc23aa308b4394f199b2b6a68ea, type: 3}
+  m_Name: Ship Data
+  m_EditorClassIdentifier: 
+  <ShipDatas>k__BackingField:
+  - Type: 0
+    ColliderCenter: {x: 0, y: 2, z: 5}
+    ColliderSize: {x: 11.5, y: 27.5, z: 88}
+    Scale: 5
+    Position: {x: 0, y: -1.8, z: 0}
+    Rotation: {x: 0, y: 0, z: 0, w: 0}
+    Prefab: {fileID: 5797839489633570269, guid: 9881b806e5acd584c9b79b883ca42c32, type: 3}
+    DefaultSpeed: 8
+  - Type: 1
+    ColliderCenter: {x: 0, y: 0, z: 0.9}
+    ColliderSize: {x: 17.8, y: 35, z: 122.5}
+    Scale: 7
+    Position: {x: 0, y: -3.2, z: 0}
+    Rotation: {x: 0, y: 0, z: 0, w: 0}
+    Prefab: {fileID: 7570417006119369567, guid: b678a602281147543962af0c854b193d, type: 3}
+    DefaultSpeed: 6.4
+  - Type: 2
+    ColliderCenter: {x: 0, y: 0, z: 3.369103}
+    ColliderSize: {x: 17.8, y: 35, z: 117.5618}
+    Scale: 7
+    Position: {x: 0, y: -1.3, z: 0}
+    Rotation: {x: 0, y: 0, z: 0, w: 0}
+    Prefab: {fileID: 8237821765082195774, guid: 12a2b8e33803133429dd293086015bd8, type: 3}
+    DefaultSpeed: 12
+  - Type: 5
+    ColliderCenter: {x: 0, y: 0, z: 6.5}
+    ColliderSize: {x: 22, y: 35, z: 153}
+    Scale: 10
+    Position: {x: 0, y: -5.2, z: 0}
+    Rotation: {x: 0, y: 0, z: 0, w: 0}
+    Prefab: {fileID: 2881459509208380744, guid: 99621623153dc034fb8c78f2fd956985, type: 3}
+    DefaultSpeed: 4
+  - Type: 4
+    ColliderCenter: {x: 0, y: 0, z: 5.37101}
+    ColliderSize: {x: 20, y: 35, z: 141.3773}
+    Scale: 8
+    Position: {x: 0, y: -3.5, z: 0}
+    Rotation: {x: 0, y: 0, z: 0, w: 0}
+    Prefab: {fileID: 3670395340743791016, guid: 01e10fdbb3f0f9947a3f67ebe9aba785, type: 3}
+    DefaultSpeed: 5.6
+  - Type: 3
+    ColliderCenter: {x: 0, y: 0, z: -0.16}
+    ColliderSize: {x: 17.8, y: 35, z: 132.173}
+    Scale: 7
+    Position: {x: 0, y: -1.6, z: 0}
+    Rotation: {x: 0, y: 1, z: 0, w: -0.00000004371139}
+    Prefab: {fileID: 2463565903006563698, guid: 7044cbddc03cb9c4a8caeb1742f0fcc6, type: 3}
+    DefaultSpeed: 8

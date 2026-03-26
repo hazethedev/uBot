@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &3950692412920867319
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3950692412920867317}
+  - component: {fileID: 3950692412920867316}
+  m_Layer: 0
+  m_Name: ObjectPooler
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3950692412920867317
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3950692412920867319}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &3950692412920867316
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3950692412920867319}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 53ab0e241f8e6fa4a845e79bb3f3259b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  pools:
+  - tag: torpedo
+    size: 60
+    prefab: {fileID: 5955791332696338842, guid: 77d25b83f51396b4a90bb478002dbc3a, type: 3}
+    parent: {fileID: 0}
+    worldPositionStays: 0
+    shouldExpand: 0
+  - tag: torpedo_1
+    size: 20
+    prefab: {fileID: 2192448617835653014, guid: db89342c986c7fd4f9c3176f08b42c66, type: 3}
+    parent: {fileID: 0}
+    worldPositionStays: 0
+    shouldExpand: 0
+  - tag: torpedo_2
+    size: 20
+    prefab: {fileID: 985139910134867790, guid: a807500fe3faffe438dfcb7eb5116fa8, type: 3}
+    parent: {fileID: 0}
+    worldPositionStays: 0
+    shouldExpand: 0
+  - tag: torpedo_3
+    size: 20
+    prefab: {fileID: 7874479603627753428, guid: 12842416b15d29c4db271302064bcbb2, type: 3}
+    parent: {fileID: 0}
+    worldPositionStays: 0
+    shouldExpand: 0
